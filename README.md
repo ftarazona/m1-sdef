@@ -37,6 +37,7 @@ Ce fichier sert notamment d'_historique de travail_.
  - **25/11/2026** - Intégration de 1 article (El Haïk)
  - **26/11/2026** - Intégration de 1 article (Cifuentes Monteiro)
  - **01/12/2026** - Passage à la norme APA
+ - **01/12/2026** - Ajout de la bibliographie secondaire, non intégrée au texte
 
  ## TODO
 
