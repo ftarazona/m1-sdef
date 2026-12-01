@@ -36,10 +36,12 @@ Ce fichier sert notamment d'_historique de travail_.
  - **23/11/2026** - Intégration des critiques 
  - **25/11/2026** - Intégration de 1 article (El Haïk)
  - **26/11/2026** - Intégration de 1 article (Cifuentes Monteiro)
+ - **01/12/2026** - Passage à la norme APA
 
  ## TODO
 
  - Thèse de Secheresse sur la simulation en santé (chapitre sur l'évaluation potentiellement) -> Lien avec M Pansu
+ - Depret et Vadcard, 
 
 
 ## Outils utilisés et cadrage
