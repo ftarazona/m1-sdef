@@ -19,6 +19,7 @@ Ce fichier sert notamment d'_historique de travail_.
  - Pastré (didactique professionnelle)
  - Chevallard (transposition didactique)
  - Leplat (geste - action/signe)
+ - Anderson (transfert)
 
 ## Historique
 
@@ -42,7 +43,8 @@ Ce fichier sert notamment d'_historique de travail_.
  ## TODO
 
  - Thèse de Secheresse sur la simulation en santé (chapitre sur l'évaluation potentiellement) -> Lien avec M Pansu
- - Depret et Vadcard, 
+ - Depret et Vadcard, indicateurs bruts/décrits/interprétés
+ - Chercher évaluation des compétences
 
 
 ## Outils utilisés et cadrage
